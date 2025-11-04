@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "main": "index.ts",
   "scripts": {
-    "new-day": "tsx scripts/generateDay.ts",
-    "day": "tsx src/index.ts",
-    "test": "vitest --watch"
+    "new-day": "tsx src/scripts/generateDay.ts",
+    "solve-day": "tsx src/scripts/solveDay.ts",
+    "test": "vitest --watch scripts/testDay.spec.ts"
   },
   "devDependencies": {
     "@types/node": "^24.8.1",

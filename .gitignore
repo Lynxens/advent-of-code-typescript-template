@@ -1,3 +1,4 @@
+# The AdventOfCode creator does not want you to share your personal input file publicly
 input.txt
 
 node_modules
@@ -5,4 +6,4 @@ package-lock.json
 dist
 
 .idea/
-.vscode/
+.DS_Store
