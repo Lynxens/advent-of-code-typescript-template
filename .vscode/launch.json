@@ -16,6 +16,6 @@
       "skipFiles": [
         "<node_internals>/**"
       ]
-    },
+    }
   ]
 }
